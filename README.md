@@ -1,2 +1,1 @@
-🔗 Live Demo: lupqn.github.io/fun-portfolio/
-
+ [🔗 **Live Demo:**](https://lupqn.github.io/fun-portfolio/)
